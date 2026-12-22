@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Je programme les tâches que vous refaites à la main. Arthur Magès, développeur Python à Bordeaux">
 <meta property="og:site_name" content="Arthur Magès">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b2429">
+<meta name="theme-color" content="#2c0f1c">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,11 +43,22 @@
 <main id="contenu">
   <section class="aplat principal">
     <div class="cadre accueil">
-    <h1>Je programme les tâches que vous refaites à la main.</h1>
     <div class="intro">
+    <h1>Je programme les tâches que vous refaites à la main.</h1>
       <p>Je suis Arthur Magès, développeur Python et administrateur systèmes à Bordeaux. Je prends des missions à distance, le soir et le week-end.</p>
       <p class="actions"><a class="bouton" href="contact.html">Me contacter</a><a class="bouton clair" href="projets.html">Voir mes projets</a></p>
     </div>
+    <figure class="apercu">
+      <div class="feuille" role="img" aria-label="Quatre lignes d'un fichier de clients mal rempli deviennent trois fiches propres, sans doublon.">
+        <ul id="feuille" aria-hidden="true">
+          <li><span class="avant">DUPUY camille;0639980112;3/2/26</span><span class="apres"><span>Camille Dupuy</span><span>06 39 98 01 12</span><span>03/02/2026</span></span></li>
+          <li><span class="avant">nadia benali;+33 639980427;2026-03-14</span><span class="apres"><span>Nadia Benali</span><span>06 39 98 04 27</span><span>14/03/2026</span></span></li>
+          <li><span class="avant">Camille Dupuy;06.39.98.01.12;</span><span class="apres doublon">Doublon supprimé</span></li>
+          <li><span class="avant">LEFORT Hugo;0033639980755;21 janv. 2026</span><span class="apres"><span>Hugo Lefort</span><span>06 39 98 07 55</span><span>21/01/2026</span></span></li>
+        </ul>
+      </div>
+      <figcaption><a href="#demo">Essayer avec votre liste</a><button id="revoir" type="button" hidden>Revoir</button></figcaption>
+    </figure>
     </div>
   </section>
 
@@ -242,7 +253,7 @@ TOM GARNIER;tom.garnier@example.fr;06-39-98-02-68;1er avril 2026</textarea>
     </div>
   </section>
 
-  <section id="parcours" class="pale bande">
+  <section id="parcours" class="bande">
     <div class="cadre parcours">
       <div><h2>Expériences</h2><ol>
         <li class="actuel"><span>Depuis septembre 2026</span><h3>Administrateur systèmes et réseaux, alternance</h3><p>Groupe Mieux Vivre. Refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes.</p></li>

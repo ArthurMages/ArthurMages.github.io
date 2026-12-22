@@ -53,4 +53,9 @@ csv.addEventListener("click", () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 
+const revoir = $("revoir"), feuille = $("feuille");
+revoir.addEventListener("click", () => {
+  for (const a of feuille.getAnimations({ subtree: true })) { a.cancel(); a.play(); }
+});
+revoir.hidden = matchMedia("(prefers-reduced-motion: reduce)").matches;
 action.hidden = false;
