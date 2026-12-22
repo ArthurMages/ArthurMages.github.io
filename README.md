@@ -1,5 +1,14 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+# Portfolio d'Arthur Magès
 
-# Portfolio
+Site statique publié sur <https://arthurmages.github.io>, sans dépendance ni étape de compilation.
 
-Created in [T3 Code](https://t3.codes).
+- `index.html`, `assets/` : le site et la démonstration de nettoyage de liste
+- `cv/` : le CV en HTML et le script qui en fait un PDF
+
+```bash
+python -m http.server          # voir le site sur http://localhost:8000
+node --test tests/*.test.mjs   # tester la démonstration
+python cv/generer.py           # régénérer le CV public (Windows, Microsoft Edge)
+```
+
+Les polices Bricolage Grotesque et Instrument Sans sont sous licence OFL, jointe dans `assets/fonts/`.

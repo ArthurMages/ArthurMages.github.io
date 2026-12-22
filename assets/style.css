@@ -1,0 +1,115 @@
+@font-face { font-family: "Bricolage"; src: url("fonts/BricolageGrotesque-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Instrument"; src: url("fonts/InstrumentSans-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument"; src: url("fonts/InstrumentSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* Jaune, vert puis bleu : le virage du bleu de bromothymol, un indicateur coloré de chimie. */
+:root {
+  --papier: #fff;
+  --encre: #152238;
+  --encre-douce: #4a5a73;
+  --trait: #d3dbe6;
+  --jaune: #f6cb3c;
+  --vert: #3f8f6b;
+  --bleu: #1c4f9c;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papier); color: var(--encre); font: 400 1.0625rem/1.6 "Instrument", system-ui, sans-serif; }
+h1, h2, h3, p, dl, dd, ol, ul { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: "Bricolage", system-ui, sans-serif; font-weight: 700; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 7.2vw, 5.25rem); line-height: 1; letter-spacing: -.035em; max-width: 14ch; }
+h2 { font-size: clamp(1.75rem, 3.4vw, 2.5rem); letter-spacing: -.02em; }
+h3 { font-size: 1.3125rem; }
+p { max-width: 66ch; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--bleu); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--bleu); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.cadre { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+.bloc { padding-block: clamp(4rem, 9vw, 7rem) 0; }
+.bloc > h2 { margin-bottom: 2.5rem; }
+.lecteur { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.evitement { position: absolute; left: 1rem; top: -4rem; padding: .5rem 1rem; background: var(--encre); color: #fff; z-index: 1; }
+.evitement:focus { top: 1rem; }
+
+.entete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 2rem; padding-block: 1.5rem; }
+.entete a { color: inherit; text-decoration: none; }
+.entete a:hover { text-decoration: underline; }
+.nom { font: 700 1.25rem "Bricolage", system-ui, sans-serif; }
+.entete nav { display: flex; gap: 1.25rem; }
+.entete nav a { padding-block: .4rem; }
+
+.accueil { padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(2.5rem, 5vw, 4rem); }
+.chapeau { margin-top: 1.75rem; font-size: 1.25rem; line-height: 1.5; max-width: 46ch; color: var(--encre-douce); }
+
+.demo { background: var(--jaune); padding-block: clamp(2rem, 4vw, 3.25rem); }
+.demo.propre { background: var(--bleu); color: #fff; animation: virage .9s ease-out; }
+@keyframes virage { from { background: var(--jaune); } 45% { background: var(--vert); } }
+.demo-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.25rem 2rem; margin-bottom: 1.5rem; }
+.demo-tete h2 { font-size: 1.625rem; margin-bottom: .35rem; }
+.demo-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+button { font: 700 1.0625rem "Instrument", system-ui, sans-serif; min-height: 3rem; padding: .6rem 1.4rem; border: 2px solid var(--encre); border-radius: 4px; background: var(--encre); color: #fff; cursor: pointer; }
+button:hover { background: #26385a; }
+.propre button { background: #fff; border-color: #fff; color: var(--bleu); }
+.propre button:hover { background: #e3ecf9; }
+.propre button.secondaire { background: transparent; color: #fff; }
+.propre button.secondaire:hover { background: rgb(255 255 255 / .15); }
+.propre :focus-visible { outline-color: var(--jaune); }
+textarea { display: block; width: 100%; height: 19.5rem; padding: 1rem 1.25rem; border: 2px solid var(--encre); border-radius: 4px; background: #fffaf0; color: var(--encre); font: 400 1rem/1.9 "Instrument", system-ui, sans-serif; resize: vertical; }
+.defile { overflow-x: auto; min-height: 19.5rem; background: #fff; color: var(--encre); border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: .7rem 1.25rem; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--trait); }
+tbody tr:last-child td { border-bottom: 0; }
+.a-verifier { margin-left: .35rem; padding: .1rem .5rem; border-radius: 3px; background: var(--jaune); font-size: .875rem; }
+.bilan { margin-top: 1rem; min-height: 1.6em; font-weight: 700; }
+
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 2.5rem 4rem; }
+.services dt { font: 700 1.3125rem/1.2 "Bricolage", system-ui, sans-serif; margin-bottom: .5rem; }
+.services dd { max-width: 48ch; color: var(--encre-douce); }
+
+.projet h3 { font-size: 1.625rem; margin-bottom: .75rem; }
+.projet p + p { margin-top: .9rem; }
+.visuel { display: block; border: 1px solid var(--trait); border-radius: 6px; overflow: hidden; }
+.vedette { display: grid; grid-template-columns: 1.55fr 1fr; gap: 2rem 3rem; align-items: center; }
+.technique { color: var(--encre-douce); font-size: .9375rem; }
+.liens { display: flex; flex-wrap: wrap; gap: .35rem 1.5rem; font-weight: 700; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 4rem; margin-top: clamp(3rem, 6vw, 5rem); }
+.duo .visuel { margin-bottom: 1.5rem; }
+.liste-titre { margin: clamp(3.5rem, 6vw, 5rem) 0 1.25rem; font-size: 1.625rem; }
+.liste { list-style: none; }
+.liste li { display: grid; grid-template-columns: 15rem 1fr 15rem 3rem; gap: .2rem 2rem; padding-block: 1rem; border-top: 1px solid var(--trait); }
+.liste h4 { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+.annee { color: var(--encre-douce); font-size: .9375rem; text-align: right; font-variant-numeric: tabular-nums; }
+
+.etapes { list-style: none; counter-reset: etape; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 3rem; }
+.etapes li { counter-increment: etape; }
+.etapes li::before { content: counter(etape); display: block; font: 700 2.5rem/1 "Bricolage", system-ui, sans-serif; color: var(--bleu); margin-bottom: .75rem; }
+.etapes h3 { margin-bottom: .5rem; }
+.etapes p, .parcours p { color: var(--encre-douce); }
+
+.parcours { list-style: none; margin-bottom: 2.5rem; }
+.parcours li { display: grid; grid-template-columns: 14rem 1fr; gap: .15rem 2rem; padding-block: 1.1rem; border-top: 1px solid var(--trait); }
+.parcours h3 { font-size: 1.1875rem; }
+
+.contact { margin-top: clamp(4rem, 9vw, 7rem); padding-block: clamp(3.5rem, 7vw, 5.5rem); background: var(--bleu); color: #fff; }
+.contact h2 { font-size: clamp(2rem, 5vw, 3.5rem); max-width: 18ch; margin-bottom: 1rem; }
+.contact a { color: #fff; }
+.contact :focus-visible { outline-color: var(--jaune); }
+.adresse { margin-block: 1.75rem 1rem; max-width: none; font: 700 clamp(1.25rem, 5vw, 2.25rem) "Bricolage", system-ui, sans-serif; }
+
+.pied { padding-block: 2rem; color: var(--encre-douce); font-size: .9375rem; }
+
+@media (max-width: 52rem) {
+  .vedette, .duo, .etapes { grid-template-columns: 1fr; }
+  .parcours li, .liste li { grid-template-columns: 1fr; }
+  .annee { text-align: left; }
+  .demo-actions, .demo-actions button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .demo.propre { animation: none; }
+}

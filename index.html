@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Magès, développeur Python et automatisation à Bordeaux</title>
+<meta name="description" content="Scripts Python, petits logiciels Windows, nettoyage de fichiers et supervision de serveurs. Missions freelance courtes, à distance, soirs et week-ends.">
+<link rel="canonical" href="https://arthurmages.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://arthurmages.github.io/">
+<meta property="og:title" content="Arthur Magès, développeur Python et automatisation">
+<meta property="og:description" content="Je programme les tâches que vous refaites à la main.">
+<meta name="theme-color" content="#f6cb3c">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="entete cadre">
+  <a class="nom" href="#contenu">Arthur Magès</a>
+  <nav aria-label="Navigation principale">
+    <a href="#services">Services</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="accueil cadre">
+    <h1>Je programme les tâches que vous refaites à la main.</h1>
+    <p class="chapeau">Je suis développeur Python et administrateur systèmes à Bordeaux. Je prends des missions courtes, à distance, le soir et le week-end.</p>
+  </section>
+
+  <section id="demo" class="demo" aria-labelledby="demo-titre">
+    <div class="cadre">
+      <div class="demo-tete">
+        <div>
+          <h2 id="demo-titre">Un exemple : cette liste de clients</h2>
+          <p>Modifiez-la ou collez la vôtre. Tout est calculé dans votre navigateur, rien n'est envoyé.</p>
+        </div>
+        <div class="demo-actions">
+          <button id="nettoyer" type="button" hidden>Nettoyer la liste</button>
+          <button id="csv" type="button" class="secondaire" hidden>Télécharger le CSV</button>
+        </div>
+      </div>
+
+      <div id="brut">
+        <label class="lecteur" for="liste">Liste brute, une personne par ligne, colonnes séparées par des points-virgules</label>
+        <textarea id="liste" rows="9" wrap="off" spellcheck="false" autocomplete="off">DUPUY camille ; Camille.Dupuy@Example.fr ; 0639980112 ; 3/2/26
+nadia  benali;nadia.benali@example.fr;+33 6 39 98 04 27;2026-03-14
+Camille Dupuy;camille.dupuy@example.fr;06.39.98.01.12;
+LEFORT Hugo;;06 39 98 07 55;21 janv. 2026
+Inès Moreau ; ines.moreau@example ; 0639980831 ; 09.04.2026
+hugo lefort;HUGO.LEFORT@example.fr;0033639980755;
+jean-marc petit;jm.petit@example.fr;(0)6 39 98 09 40;12-05-2026
+Nadia Benali;Nadia.Benali@example.fr;;14/03/2026
+TOM GARNIER;tom.garnier@example.fr;06-39-98-02-68;1er avril 2026</textarea>
+      </div>
+
+      <div id="resultat" class="defile" tabindex="0" role="region" aria-label="Liste nettoyée" hidden>
+        <table>
+          <thead><tr><th scope="col">Nom</th><th scope="col">Email</th><th scope="col">Téléphone</th><th scope="col">Dernier achat</th></tr></thead>
+          <tbody id="corps"></tbody>
+        </table>
+      </div>
+      <p id="bilan" class="bilan" role="status"></p>
+      <noscript><p>Activez JavaScript pour lancer la démonstration.</p></noscript>
+    </div>
+  </section>
+
+  <section id="services" class="cadre bloc">
+    <h2>Ce que je peux faire pour vous</h2>
+    <dl class="services">
+      <div>
+        <dt>Remettre des fichiers en ordre</dt>
+        <dd>Fusionner des exports Excel ou CSV, supprimer les doublons, contrôler les erreurs. Vous relancez le script quand vous en avez besoin.</dd>
+      </div>
+      <div>
+        <dt>Créer un petit logiciel Windows</dt>
+        <dd>Une application avec une vraie interface et un installateur, utilisable par quelqu'un qui n'a jamais ouvert un terminal.</dd>
+      </div>
+      <div>
+        <dt>Automatiser une tâche répétitive</dt>
+        <dd>Un script Python, PowerShell ou Bash qui récupère, transforme et range vos données, à la demande ou à heure fixe.</dd>
+      </div>
+      <div>
+        <dt>Surveiller et fiabiliser un serveur</dt>
+        <dd>Linux, Docker, PostgreSQL : sauvegardes dont la restauration est testée, tableaux de bord Grafana ou Zabbix, alertes.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="projets" class="cadre bloc">
+    <h2>Projets</h2>
+
+    <article class="projet vedette">
+      <a class="visuel" href="https://github.com/ArthurMages/PCMopping"><img src="assets/img/pcmopping.webp" width="1475" height="800" alt="PCMopping : liste de fichiers détectés, avec leur taille, leur niveau de risque et un conseil"></a>
+      <div>
+        <h3>PCMopping</h3>
+        <p>Un logiciel Windows de nettoyage que je développe seul, en Python. Il repère les fichiers inutiles et les doublons exacts, explique pourquoi il les propose, et peut les mettre en quarantaine pour revenir en arrière.</p>
+        <p>Le plus difficile était de ne rien supprimer à tort : clés, projets en cours, sauvegardes de jeux et dernière copie d'un doublon sont protégés.</p>
+        <p class="technique">Python, CustomTkinter, PyInstaller, GitHub Actions</p>
+        <p class="liens"><a href="https://github.com/ArthurMages/PCMopping">Voir le code</a><a href="https://github.com/ArthurMages/PCMopping/releases/latest">Télécharger la dernière version</a></p>
+      </div>
+    </article>
+
+    <div class="duo">
+      <article class="projet">
+        <a class="visuel" href="https://arthurmages.github.io/Aurdinater/"><img src="assets/img/aurdinater.webp" width="1280" height="800" loading="lazy" alt="Page d'accueil du site Aurdinater"></a>
+        <h3>Aurdinater</h3>
+        <p>Un musée des pannes informatiques, réalisé à deux. Un générateur en Python transforme des fichiers Markdown en site, et chaque contribution est vérifiée puis publiée automatiquement.</p>
+        <p class="technique">Python, HTML, CSS, GitHub Actions</p>
+        <p class="liens"><a href="https://arthurmages.github.io/Aurdinater/">Visiter le site</a><a href="https://github.com/ArthurMages/Aurdinater">Voir le code</a></p>
+      </article>
+
+      <article class="projet">
+        <div class="visuel"><img src="assets/img/supervision.webp" width="1280" height="800" loading="lazy" alt="Tableau de bord Grafana : état des services, temps de réponse, processeur, mémoire et disque"></div>
+        <h3>Supervision d'un parc de serveurs</h3>
+        <p>Quatre machines virtuelles surveillées de bout en bout, avec un tableau de bord et des alertes. J'ai provoqué des pannes pour vérifier que chacune était détectée. Travail individuel sur une entreprise fictive.</p>
+        <p class="technique">Prometheus, Alertmanager, Grafana, Python, Bash</p>
+      </article>
+
+      <article class="projet">
+        <h3>Asteria, reprise en main d'un système d'information</h3>
+        <p>À cinq, nous avons reconstruit sur maquette le réseau d'une entreprise fictive : treize machines, deux pare-feu, une application en conteneurs et une base PostgreSQL répliquée. Les configurations des pare-feu sont sauvegardées chaque nuit.</p>
+        <p class="technique">Ansible, OPNsense, Docker, PostgreSQL, Active Directory</p>
+      </article>
+
+      <article class="projet">
+        <h3>Cabot, maintenance d'un logiciel existant</h3>
+        <p>À trois, nous avons repris un outil de surveillance open source écrit en Python. J'ai corrigé des bugs et des failles, mis en place des tests automatisés dans un navigateur et documenté le plan de test.</p>
+        <p class="technique">Python, Django, Playwright, SonarQube, Semgrep</p>
+        <p class="liens"><a href="https://github.com/ArthurMages/cabot-Cours-TMA">Voir le code</a></p>
+      </article>
+    </div>
+
+    <h3 class="liste-titre">Tous les autres projets</h3>
+    <ul class="liste">
+      <li><h4>Jeu de combat en ligne</h4><p>Projet personnel à deux, en cours : moteur de combat, serveur avec comptes et parties en temps réel, client 3D. Dépôt privé.</p><p class="technique">C#, ASP.NET Core, PostgreSQL, Unity</p><span class="annee">2026</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/TP-SGBD">Administration PostgreSQL</a></h4><p>Huit travaux documentés : droits d'accès, sauvegarde et restauration, optimisation de requêtes, supervision.</p><p class="technique">PostgreSQL, Docker, Grafana</p><span class="annee">2026</span></li>
+      <li><h4>Haute disponibilité</h4><p>Travaux pratiques sur des services qui continuent de répondre quand une machine tombe.</p><p class="technique">Pacemaker, HAProxy, Ceph, MySQL</p><span class="annee">2026</span></li>
+      <li><h4>Requêtes et index MongoDB</h4><p>Exercices de modélisation, d'agrégation et d'indexation.</p><p class="technique">MongoDB, JavaScript</p><span class="annee">2026</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/CoursTestUnitCsharp">Tests unitaires en C#</a></h4><p>Stock, panier et heure en toutes lettres, écrits avec leurs tests. À deux.</p><p class="technique">C#, .NET</p><span class="annee">2026</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/mazecs-final-amages-sgodard">Labyrinthe</a></h4><p>Jeu jouable dans un terminal puis dans un navigateur, développé à deux à partir d'une base fournie en cours.</p><p class="technique">C#, Blazor</p><span class="annee">2026</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/PizzaMansiet">PizzaMansiet</a></h4><p>Site de commande de pizzas, projet de cours.</p><p class="technique">Vue 3, TypeScript, Playwright</p><span class="annee">2025</span></li>
+      <li><h4>Observatoire des Vertes Vallées</h4><p>Réseau d'un établissement public fictif, à trois : pare-feu, domaine Windows, cloud privé.</p><p class="technique">pfSense, Windows Server, Nextcloud</p><span class="annee">2025</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/DreamGuide">DreamGuide</a></h4><p>Application mobile de journal de rêves avec recherche, statistiques et export, à deux.</p><p class="technique">React Native, TypeScript</p><span class="annee">2025</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/ERStats">ER Stats</a></h4><p>Profils, historiques et classements des joueurs d'un jeu en ligne, à partir de son API.</p><p class="technique">React, API REST</p><span class="annee">2025</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/ProjetCybersecuriteSN1">Démonstration de faille XSS</a></h4><p>Une application volontairement vulnérable, et sa version corrigée.</p><p class="technique">PHP, Python</p><span class="annee">2025</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/InnovaMemberTest">Mini-jeux de hasard</a></h4><p>Machine à sous, boîte mystère et roulette, sans bibliothèque.</p><p class="technique">JavaScript</p><span class="annee">2025</span></li>
+      <li><h4>EPSI Cards</h4><p>Jeu de cartes dans le terminal contre l'ordinateur, à deux. Dépôt privé.</p><p class="technique">Python</p><span class="annee">2025</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/MuseumEffectEPSI">Museum Effect</a></h4><p>Site de présentation de musées avec formulaire de contact, en équipe.</p><p class="technique">PHP, SQL, CSS</p><span class="annee">2024</span></li>
+      <li><h4><a href="https://github.com/ArthurMages/Exo-GIT-SN1">Premiers pas avec Git</a></h4><p>Petites pages écrites à deux pour apprendre à collaborer.</p><p class="technique">HTML, CSS, Git</p><span class="annee">2024</span></li>
+    </ul>
+  </section>
+
+  <section class="cadre bloc">
+    <h2>Comment se passe une mission</h2>
+    <ol class="etapes">
+      <li><h3>Vous m'expliquez la tâche</h3><p>Un email suffit, avec si possible un fichier d'exemple sans données sensibles.</p></li>
+      <li><h3>Je vous envoie un devis</h3><p>Il décrit ce qui sera livré, le prix et le délai. Si je ne suis pas la bonne personne, je vous le dis.</p></li>
+      <li><h3>Vous testez sur vos cas réels</h3><p>Je corrige, puis je livre le code source et un mode d'emploi.</p></li>
+    </ol>
+  </section>
+
+  <section id="parcours" class="cadre bloc">
+    <h2>Parcours</h2>
+    <ul class="parcours">
+      <li><span>En cours</span><div><h3>Administrateur systèmes et réseaux, en alternance</h3><p>Groupe Mieux Vivre : refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes</p></div></li>
+      <li><span>Depuis 2024</span><div><h3>Bachelor informatique</h3><p>EPSI Bordeaux, administration systèmes, réseaux et bases de données</p></div></li>
+      <li><span>Janvier à février 2026</span><div><h3>Support technique de niveau 2, stage</h3><p>Bouygues Telecom Entreprises : diagnostic d'incidents réseau en binôme, pour des clients professionnels</p></div></li>
+      <li><span>Avril à juin 2025</span><div><h3>Analyste SIEM, stage</h3><p>Laboratoire CELIA du CNRS : comparaison de solutions de collecte de journaux, documentation complète de la solution retenue</p></div></li>
+      <li><span>2021 à 2024</span><div><h3>Licence de chimie</h3><p>Université de Bordeaux</p></div></li>
+    </ul>
+    <p class="liens"><a href="assets/Arthur-Mages-CV.pdf">Lire mon CV (PDF)</a></p>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="cadre">
+      <h2>Quelle tâche vous fait perdre du temps ?</h2>
+      <p>Décrivez-la en quelques lignes. J'ai un poste en journée, je réponds donc le soir.</p>
+      <p class="adresse"><a href="mailto:arthur.mages@gmail.com?subject=Une%20t%C3%A2che%20%C3%A0%20automatiser">arthur.mages@gmail.com</a></p>
+      <p class="liens"><a href="https://github.com/ArthurMages">Mon profil GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="cadre pied">
+  <p>Site édité par Arthur Magès et hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Aucun cookie, aucune mesure d'audience.</p>
+</footer>
+</body>
+</html>
