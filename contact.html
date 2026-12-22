@@ -2,9 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contacter Arthur Magès, développeur Python à Bordeaux</title>
 <meta name="description" content="Écrire à Arthur Magès pour une mission ou une question : automatisation, logiciel Windows, serveur ou base de données.">
+<meta name="author" content="Arthur Magès">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arthurmages.github.io/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -12,25 +16,35 @@
 <meta property="og:title" content="Contacter Arthur Magès, développeur Python à Bordeaux">
 <meta property="og:description" content="Écrire à Arthur Magès pour une mission ou une question : automatisation, logiciel Windows, serveur ou base de données.">
 <meta property="og:image" content="https://arthurmages.github.io/assets/img/partage.png">
-<meta name="theme-color" content="#ffffff">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Je programme les tâches que vous refaites à la main. Arthur Magès, développeur Python à Bordeaux">
+<meta property="og:site_name" content="Arthur Magès">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#152238">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <script type="module" src="assets/contact.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://arthurmages.github.io/#arthur", "name": "Arthur Magès", "givenName": "Arthur", "familyName": "Magès", "url": "https://arthurmages.github.io/", "jobTitle": "Développeur Python et administrateur systèmes et réseaux", "description": "Développeur Python et administrateur systèmes à Bordeaux. Missions à distance, le soir et le week-end : automatisation, logiciels Windows, bases de données et supervision.", "address": {"@type": "PostalAddress", "addressLocality": "Bordeaux", "addressCountry": "FR"}, "sameAs": ["https://github.com/ArthurMages"], "knowsLanguage": ["fr", "en"], "knowsAbout": ["Python", "Automatisation", "PowerShell", "Bash", "SQL", "PostgreSQL", "Docker", "Ansible", "Linux", "Windows Server", "Prometheus", "Grafana"], "worksFor": {"@type": "Organization", "name": "Groupe Mieux Vivre"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "EPSI Bordeaux"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université de Bordeaux"}, "award": "Prix national au concours MyDIL (2025)"}, {"@type": "WebSite", "@id": "https://arthurmages.github.io/#site", "url": "https://arthurmages.github.io/", "name": "Arthur Magès", "inLanguage": "fr", "publisher": {"@id": "https://arthurmages.github.io/#arthur"}}, {"@type": "ContactPage", "url": "https://arthurmages.github.io/contact.html", "name": "Contacter Arthur Magès", "inLanguage": "fr", "isPartOf": {"@id": "https://arthurmages.github.io/#site"}, "about": {"@id": "https://arthurmages.github.io/#arthur"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://arthurmages.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://arthurmages.github.io/contact.html"}]}]}</script>
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
-<header class="entete">
+<header class="entete aplat encre">
   <div class="cadre">
-    <a class="nom" href="index.html">Arthur Magès</a>
-    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="index.html#a-propos">À propos</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="nom" href="./">Arthur Magès</a>
+    <nav aria-label="Navigation principale"><a href="./">Accueil</a><a href="projets.html">Projets</a><a href="./#a-propos">À propos</a><a class="ecrire" href="contact.html" aria-current="page">Contact</a></nav>
   </div>
 </header>
 
 <main id="contenu">
-  <section class="tete cadre">
+  <section class="aplat jaune">
+    <div class="cadre tete">
     <h1>Contact</h1>
     <p>Décrivez votre besoin en quelques lignes, même s'il n'est pas encore précis. Je travaille en journée et je réponds le soir.</p>
+    </div>
   </section>
   <div class="cadre contact">
     <form id="formulaire">
@@ -50,7 +64,7 @@
       <div id="suite" role="status"></div>
       <noscript><p>Le formulaire a besoin de JavaScript. Vous pouvez m'écrire directement à arthur.mages@gmail.com.</p></noscript>
     </form>
-    <aside>
+    <aside class="aplat bleu">
       <h2>Écrire directement</h2>
       <p class="adresse"><a href="mailto:arthur.mages@gmail.com">arthur.mages@gmail.com</a></p>
       <button type="button" id="copier" class="bouton clair" hidden>Copier l'adresse</button>
@@ -62,9 +76,21 @@
       </dl>
     </aside>
   </div>
+
+  <section class="pale bande" aria-labelledby="titre-questions">
+    <div class="cadre questions">
+      <h2 id="titre-questions">Questions fréquentes</h2>
+      <div>
+        <details open><summary>Quelles missions prenez-vous ?</summary><p>L'automatisation de tâches, le nettoyage de fichiers Excel ou CSV, les petits logiciels Windows, la supervision de serveurs et l'administration de bases PostgreSQL. <a href="./#services">Voir le détail des services</a>.</p></details>
+        <details><summary>Quand travaillez-vous sur une mission ?</summary><p>Le soir et le week-end. En journée, je suis administrateur systèmes et réseaux en alternance.</p></details>
+        <details><summary>Avec quels langages et quels outils ?</summary><p>Surtout Python, avec PowerShell, Bash et SQL. Côté serveur, je travaille avec Linux, Docker, PostgreSQL, Ansible, Prometheus et Grafana.</p></details>
+        <details><summary>Peut-on lire votre code avant de vous écrire ?</summary><p>Oui. Le code de PCMopping, d'Aurdinater et de plusieurs autres projets est public sur GitHub. Les liens sont sur la <a href="projets.html">page Projets</a>.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="pied">
+<footer class="pied aplat encre">
   <div class="cadre">
     <p class="liens"><a href="mailto:arthur.mages@gmail.com">arthur.mages@gmail.com</a><a href="https://github.com/ArthurMages">GitHub</a><a href="assets/Arthur-Mages-CV.pdf">CV (PDF)</a></p>
     <p>Site édité par Arthur Magès, hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Aucun cookie, aucune mesure d'audience.</p>

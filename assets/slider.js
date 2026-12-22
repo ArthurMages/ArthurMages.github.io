@@ -64,7 +64,8 @@ for (const slider of document.querySelectorAll(".slider")) {
 
 const loupe = document.getElementById("loupe");
 if (loupe) {
-  const grande = loupe.querySelector("img");
+  const grande = new Image();
+  loupe.append(grande);
   for (const bouton of document.querySelectorAll(".agrandir")) {
     bouton.addEventListener("click", () => {
       const img = bouton.querySelector("img");

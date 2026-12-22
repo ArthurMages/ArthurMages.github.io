@@ -2,9 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthur Magès, développeur Python et automatisation à Bordeaux</title>
 <meta name="description" content="Développeur Python et administrateur systèmes à Bordeaux : automatisation, logiciels Windows, bases de données et supervision. Projets, parcours et contact.">
+<meta name="author" content="Arthur Magès">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://arthurmages.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -12,28 +16,38 @@
 <meta property="og:title" content="Arthur Magès, développeur Python et automatisation à Bordeaux">
 <meta property="og:description" content="Développeur Python et administrateur systèmes à Bordeaux : automatisation, logiciels Windows, bases de données et supervision. Projets, parcours et contact.">
 <meta property="og:image" content="https://arthurmages.github.io/assets/img/partage.png">
-<meta name="theme-color" content="#ffffff">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Je programme les tâches que vous refaites à la main. Arthur Magès, développeur Python à Bordeaux">
+<meta property="og:site_name" content="Arthur Magès">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#152238">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <script type="module" src="assets/slider.js"></script>
 <script type="module" src="assets/app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://arthurmages.github.io/#arthur", "name": "Arthur Magès", "givenName": "Arthur", "familyName": "Magès", "url": "https://arthurmages.github.io/", "jobTitle": "Développeur Python et administrateur systèmes et réseaux", "description": "Développeur Python et administrateur systèmes à Bordeaux. Missions à distance, le soir et le week-end : automatisation, logiciels Windows, bases de données et supervision.", "address": {"@type": "PostalAddress", "addressLocality": "Bordeaux", "addressCountry": "FR"}, "sameAs": ["https://github.com/ArthurMages"], "knowsLanguage": ["fr", "en"], "knowsAbout": ["Python", "Automatisation", "PowerShell", "Bash", "SQL", "PostgreSQL", "Docker", "Ansible", "Linux", "Windows Server", "Prometheus", "Grafana"], "worksFor": {"@type": "Organization", "name": "Groupe Mieux Vivre"}, "affiliation": {"@type": "CollegeOrUniversity", "name": "EPSI Bordeaux"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Université de Bordeaux"}, "award": "Prix national au concours MyDIL (2025)"}, {"@type": "WebSite", "@id": "https://arthurmages.github.io/#site", "url": "https://arthurmages.github.io/", "name": "Arthur Magès", "inLanguage": "fr", "publisher": {"@id": "https://arthurmages.github.io/#arthur"}}, {"@type": "ProfilePage", "@id": "https://arthurmages.github.io/#page", "url": "https://arthurmages.github.io/", "name": "Arthur Magès, développeur Python et automatisation à Bordeaux", "inLanguage": "fr", "isPartOf": {"@id": "https://arthurmages.github.io/#site"}, "mainEntity": {"@id": "https://arthurmages.github.io/#arthur"}, "dateModified": "2026-12-22"}]}</script>
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
-<header class="entete">
+<header class="entete aplat encre">
   <div class="cadre">
-    <a class="nom" href="index.html">Arthur Magès</a>
-    <nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="projets.html">Projets</a><a href="index.html#a-propos">À propos</a><a href="contact.html">Contact</a></nav>
+    <a class="nom" href="./">Arthur Magès</a>
+    <nav aria-label="Navigation principale"><a href="./" aria-current="page">Accueil</a><a href="projets.html">Projets</a><a href="./#a-propos">À propos</a><a class="ecrire" href="contact.html">Contact</a></nav>
   </div>
 </header>
 
 <main id="contenu">
-  <section class="accueil cadre">
+  <section class="aplat jaune">
+    <div class="cadre accueil">
     <h1>Je programme les tâches que vous refaites à la main.</h1>
     <div class="intro">
       <p>Je suis Arthur Magès, développeur Python et administrateur systèmes à Bordeaux. Je prends des missions à distance, le soir et le week-end.</p>
       <p class="actions"><a class="bouton" href="contact.html">Me contacter</a><a class="bouton clair" href="projets.html">Voir mes projets</a></p>
+    </div>
     </div>
   </section>
 
@@ -42,9 +56,9 @@
       <h2 id="titre-projets">Projets</h2>
       <a href="projets.html">Tous les projets en détail</a>
     </div>
-    <div class="slider grand" role="region" aria-roledescription="carrousel" aria-label="Projets">
+    <div class="slider grand" role="region" aria-roledescription="carrousel" aria-label="Aperçu des projets">
       <ul class="piste" tabindex="0">
-        <li class="vue" data-titre="PCMopping">
+        <li class="vue aplat bleu" data-titre="PCMopping">
           <a class="visuel" href="projets.html#pcmopping" tabindex="-1" aria-hidden="true"><img src="assets/img/pcmopping-1.webp" width="1440" height="900" alt=""></a>
           <div class="texte">
             <h3>PCMopping</h3>
@@ -53,25 +67,43 @@
             <p class="liens"><a href="projets.html#pcmopping">Découvrir le projet<span class="lecteur"> PCMopping</span></a><a href="https://github.com/ArthurMages/PCMopping">Voir le code<span class="lecteur"> de PCMopping</span> sur GitHub</a></p>
           </div>
         </li>
-        <li class="vue" data-titre="Aurdinater">
+        <li class="vue aplat vert" data-titre="Veille des marchés publics">
+          <a class="visuel" href="projets.html#marches-publics" tabindex="-1" aria-hidden="true"><img src="assets/img/marches-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Veille des marchés publics</h3>
+            <p>Un site qui repère les contrats publics bientôt terminés, avant que l'appel d'offres ne paraisse.</p>
+            <p class="technique">Python, FastAPI, DuckDB, SQLite, Docker</p>
+            <p class="liens"><a href="projets.html#marches-publics">Découvrir le projet<span class="lecteur"> Veille des marchés publics</span></a></p>
+          </div>
+        </li>
+        <li class="vue aplat encre" data-titre="Registres HACCP">
+          <a class="visuel" href="projets.html#haccp" tabindex="-1" aria-hidden="true"><img src="assets/img/haccp-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Registres HACCP</h3>
+            <p>Une application mobile qui remplace le classeur d'hygiène des petites cuisines.</p>
+            <p class="technique">React Native, Expo, TypeScript, SQLite</p>
+            <p class="liens"><a href="projets.html#haccp">Découvrir le projet<span class="lecteur"> Registres HACCP</span></a></p>
+          </div>
+        </li>
+        <li class="vue aplat jaune" data-titre="Aurdinater">
           <a class="visuel" href="projets.html#aurdinater" tabindex="-1" aria-hidden="true"><img src="assets/img/aurdinater-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>Aurdinater</h3>
             <p>Un musée des pannes informatiques, généré en Python et publié automatiquement à chaque contribution.</p>
             <p class="technique">Python, HTML, CSS, GitHub Actions</p>
-            <p class="liens"><a href="projets.html#aurdinater">Découvrir le projet<span class="lecteur"> Aurdinater</span></a><a href="https://github.com/ArthurMages/Aurdinater">Voir le code<span class="lecteur"> de Aurdinater</span> sur GitHub</a></p>
+            <p class="liens"><a href="projets.html#aurdinater">Découvrir le projet<span class="lecteur"> Aurdinater</span></a><a href="https://github.com/ArthurMages/Aurdinater">Voir le code<span class="lecteur"> d'Aurdinater</span> sur GitHub</a></p>
           </div>
         </li>
-        <li class="vue" data-titre="Asteria">
+        <li class="vue aplat bleu" data-titre="Asteria">
           <a class="visuel" href="projets.html#asteria" tabindex="-1" aria-hidden="true"><img src="assets/img/asteria-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>Asteria</h3>
-            <p>La reprise en main du système d'information d'une entreprise fictive : treize machines sur deux sites.</p>
+            <p>La reprise en main du système d'information d'une entreprise fictive : treize machines sur deux sites.</p>
             <p class="technique">Ansible, OPNsense, Docker, PostgreSQL, Active Directory</p>
             <p class="liens"><a href="projets.html#asteria">Découvrir le projet<span class="lecteur"> Asteria</span></a></p>
           </div>
         </li>
-        <li class="vue" data-titre="Supervision d'un parc">
+        <li class="vue aplat vert" data-titre="Supervision d'un parc">
           <a class="visuel" href="projets.html#supervision" tabindex="-1" aria-hidden="true"><img src="assets/img/supervision-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>Supervision d'un parc</h3>
@@ -80,25 +112,25 @@
             <p class="liens"><a href="projets.html#supervision">Découvrir le projet<span class="lecteur"> Supervision d'un parc</span></a></p>
           </div>
         </li>
-        <li class="vue" data-titre="Cabot">
+        <li class="vue aplat encre" data-titre="Cabot">
           <a class="visuel" href="projets.html#cabot" tabindex="-1" aria-hidden="true"><img src="assets/img/cabot-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>Cabot</h3>
-            <p>La maintenance d'un outil de surveillance open source en Python : corrections, sécurité et tests.</p>
+            <p>La maintenance d'un outil de surveillance open source en Python : corrections, sécurité et tests.</p>
             <p class="technique">Python, Django, Playwright, SonarQube, Semgrep</p>
             <p class="liens"><a href="projets.html#cabot">Découvrir le projet<span class="lecteur"> Cabot</span></a><a href="https://github.com/ArthurMages/cabot-Cours-TMA">Voir le code<span class="lecteur"> de Cabot</span> sur GitHub</a></p>
           </div>
         </li>
-        <li class="vue" data-titre="Administration PostgreSQL">
+        <li class="vue aplat jaune" data-titre="Administration PostgreSQL">
           <a class="visuel" href="projets.html#postgresql" tabindex="-1" aria-hidden="true"><img src="assets/img/postgresql-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>Administration PostgreSQL</h3>
             <p>Une base de données sécurisée, sauvegardée, optimisée et surveillée, documentée pas à pas.</p>
             <p class="technique">PostgreSQL, Docker, Bash, Prometheus, Grafana</p>
-            <p class="liens"><a href="projets.html#postgresql">Découvrir le projet<span class="lecteur"> Administration PostgreSQL</span></a><a href="https://github.com/ArthurMages/TP-SGBD">Voir le code<span class="lecteur"> de Administration PostgreSQL</span> sur GitHub</a></p>
+            <p class="liens"><a href="projets.html#postgresql">Découvrir le projet<span class="lecteur"> Administration PostgreSQL</span></a><a href="https://github.com/ArthurMages/TP-SGBD">Voir le code<span class="lecteur"> d'Administration PostgreSQL</span> sur GitHub</a></p>
           </div>
         </li>
-        <li class="vue" data-titre="DreamGuide">
+        <li class="vue aplat bleu" data-titre="DreamGuide">
           <a class="visuel" href="projets.html#dreamguide" tabindex="-1" aria-hidden="true"><img src="assets/img/dreamguide-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
           <div class="texte">
             <h3>DreamGuide</h3>
@@ -120,7 +152,7 @@
     <div class="cadre">
       <div class="demo-tete">
         <div>
-          <h2 id="demo-titre">Un exemple à essayer : cette liste de clients</h2>
+          <h2 id="demo-titre">Un exemple à essayer : cette liste de clients</h2>
           <p>Modifiez-la ou collez la vôtre. Tout est calculé dans votre navigateur, rien n'est envoyé.</p>
         </div>
         <div class="demo-actions">
@@ -131,7 +163,7 @@
 
       <div id="brut">
         <label class="lecteur" for="liste">Liste brute, une personne par ligne, colonnes séparées par des points-virgules</label>
-        <textarea id="liste" rows="9" wrap="off" spellcheck="false" autocomplete="off">DUPUY camille ; Camille.Dupuy@Example.fr ; 0639980112 ; 3/2/26
+        <textarea id="liste" rows="9" spellcheck="false" autocomplete="off">DUPUY camille ; Camille.Dupuy@Example.fr ; 0639980112 ; 3/2/26
 nadia  benali;nadia.benali@example.fr;+33 6 39 98 04 27;2026-03-14
 Camille Dupuy;camille.dupuy@example.fr;06.39.98.01.12;
 LEFORT Hugo;;06 39 98 07 55;21 janv. 2026
@@ -153,62 +185,99 @@ TOM GARNIER;tom.garnier@example.fr;06-39-98-02-68;1er avril 2026</textarea>
     </div>
   </section>
 
-  <section id="services" class="cadre bloc">
+  <section id="services" class="cadre bloc services-bloc">
     <h2>Ce que je peux faire pour vous</h2>
-    <dl class="services">
-      <div>
-        <dt>Remettre des fichiers en ordre</dt>
-        <dd>Fusionner des exports Excel ou CSV, supprimer les doublons, contrôler les erreurs. Vous relancez le script quand vous en avez besoin.</dd>
-      </div>
-      <div>
-        <dt>Créer un petit logiciel Windows</dt>
-        <dd>Une application avec une vraie interface et un installateur, utilisable par quelqu'un qui n'a jamais ouvert un terminal.</dd>
-      </div>
-      <div>
-        <dt>Automatiser une tâche répétitive</dt>
-        <dd>Un script Python, PowerShell ou Bash qui récupère, transforme et range vos données, à la demande ou à heure fixe.</dd>
-      </div>
-      <div>
-        <dt>Surveiller et fiabiliser un serveur</dt>
-        <dd>Linux, Docker, PostgreSQL : sauvegardes dont la restauration est testée, tableaux de bord Grafana ou Zabbix, alertes.</dd>
-      </div>
-    </dl>
+    <div class="services">
+      <article class="service large aplat bleu">
+        <svg viewBox="0 0 240 110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22h52M18 40h58M2 58h46M22 76h44M8 94h60"/><path d="M96 58h30M116 47l11 11-11 11"/><rect x="146" y="10" width="90" height="90" rx="6"/><path d="M146 34h90M146 56h90M146 78h90M184 10v90"/></svg>
+        <div>
+          <h3>Remettre des fichiers en ordre</h3>
+          <p>Fusionner des exports Excel ou CSV, supprimer les doublons, contrôler les erreurs. Vous relancez le script quand vous en avez besoin.</p>
+          <p class="liens"><a href="#demo">Essayer la démonstration</a></p>
+        </div>
+      </article>
+      <article class="service etroit aplat jaune">
+        <svg viewBox="0 0 240 110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="176" height="98" rx="8"/><path d="M2 30h176M148 18h.1M162 18h.1M22 50h84"/><rect x="22" y="64" width="136" height="20" rx="10"/><path d="M34 74h64" stroke-width="8"/></svg>
+        <div>
+          <h3>Créer un petit logiciel Windows</h3>
+          <p>Une application avec une vraie interface et un installateur, utilisable par quelqu'un qui n'a jamais ouvert un terminal.</p>
+          <p class="liens"><a href="projets.html#pcmopping">Exemple : PCMopping</a></p>
+        </div>
+      </article>
+      <article class="service etroit aplat encre">
+        <svg viewBox="0 0 240 110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="48" cy="55" r="44"/><path d="M48 28v27l18 12M112 55h32M133 44l11 11-11 11"/><path d="M168 10h36l18 18v72h-54z"/><path d="M181 58l10 10 18-20"/></svg>
+        <div>
+          <h3>Automatiser une tâche répétitive</h3>
+          <p>Un script Python, PowerShell ou Bash qui récupère, transforme et range vos données, à la demande ou à heure fixe.</p>
+          <p class="liens"><a href="projets.html#marches-publics">Exemple : la veille des marchés publics</a></p>
+        </div>
+      </article>
+      <article class="service large aplat vert">
+        <svg viewBox="0 0 240 110" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="86" height="26" rx="5"/><rect x="4" y="42" width="86" height="26" rx="5"/><rect x="4" y="76" width="86" height="26" rx="5"/><path d="M18 21h.1M18 55h.1M18 89h.1M34 21h30M34 55h30M34 89h30"/><path d="M112 55h30l12-34 18 66 14-32h48"/></svg>
+        <div>
+          <h3>Surveiller et fiabiliser un serveur</h3>
+          <p>Linux, Docker, PostgreSQL : sauvegardes dont la restauration est testée, tableaux de bord Grafana ou Zabbix, alertes.</p>
+          <p class="liens"><a href="projets.html#supervision">Exemple : la supervision d'un parc</a></p>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <section id="a-propos" class="cadre bloc">
-    <div class="apropos">
-      <h2>À propos</h2>
+  <section id="a-propos" class="aplat encre bande">
+    <div class="cadre apropos">
       <div>
-        <p>J'ai commencé par la chimie. J'y ai pris l'habitude de tester une hypothèse avant de conclure, et c'est aussi ma façon de programmer.</p>
-        <p>Aujourd'hui, je suis administrateur systèmes et réseaux en alternance et je termine mon bachelor informatique. Je connais donc les deux côtés d'un outil : l'écrire, puis le faire fonctionner tous les jours. En 2025, j'ai aussi remporté un prix national au concours MyDIL.</p>
+        <h2>À propos</h2>
+        <p class="phrase">J'ai commencé par la chimie. J'y ai pris l'habitude de tester une hypothèse avant de conclure.</p>
+        <p>C'est aussi ma façon de programmer. Aujourd'hui, je suis administrateur systèmes et réseaux en alternance et je termine mon bachelor informatique. Je connais donc les deux côtés d'un outil : l'écrire, puis le faire fonctionner tous les jours.</p>
         <p>En dehors de l'informatique, je pratique la comédie musicale depuis plus de quatorze ans.</p>
-        <p class="liens"><a href="assets/Arthur-Mages-CV.pdf">Lire mon CV (PDF)</a></p>
+        <p class="liens"><a class="bouton" href="assets/Arthur-Mages-CV.pdf">Lire mon CV (PDF)</a></p>
       </div>
+      <dl class="reperes-perso">
+        <div><dt>Distinction</dt><dd>Prix national au concours MyDIL, 2025</dd></div>
+        <div><dt>Disponibilité</dt><dd>Soirs et week-ends</dd></div>
+        <div><dt>Lieu</dt><dd>À distance, ou autour de Bordeaux</dd></div>
+        <div><dt>Langues</dt><dd>Français et anglais</dd></div>
+      </dl>
     </div>
-    <div class="parcours">
-      <div><h3>Expériences</h3><ol>
-        <li><span>Avril à juin 2025</span><h4>Analyste SIEM, stage</h4><p>Laboratoire CELIA, CNRS. Comparaison de solutions de collecte de journaux, puis documentation complète de la solution Loki, Prometheus et Grafana.</p></li>
-        <li><span>Janvier à février 2026</span><h4>Support technique de niveau 2, stage</h4><p>Bouygues Telecom Entreprises. Diagnostic d'incidents réseau en binôme, pour des clients professionnels.</p></li>
-        <li class="actuel"><span>Depuis 2026</span><h4>Administrateur systèmes et réseaux, alternance</h4><p>Groupe Mieux Vivre. Refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes.</p></li>
+  </section>
+
+  <section id="parcours" class="pale bande">
+    <div class="cadre parcours">
+      <div><h2>Expériences</h2><ol>
+        <li class="actuel"><span>Depuis 2026</span><h3>Administrateur systèmes et réseaux, alternance</h3><p>Groupe Mieux Vivre. Refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes.</p></li>
+        <li><span>Janvier à février 2026</span><h3>Support technique de niveau 2, stage</h3><p>Bouygues Telecom Entreprises. Diagnostic d'incidents réseau en binôme, pour des clients professionnels.</p></li>
+        <li><span>Avril à juin 2025</span><h3>Analyste SIEM, stage</h3><p>Laboratoire CELIA, CNRS. Comparaison de solutions de collecte de journaux, puis documentation complète de la solution Loki, Prometheus et Grafana.</p></li>
       </ol></div>
-      <div><h3>Formations</h3><ol>
-        <li class="actuel"><span>Depuis 2024</span><h4>Bachelor informatique</h4><p>EPSI Bordeaux. Administration des systèmes, des réseaux et des bases de données.</p></li>
-        <li><span>2021 à 2024</span><h4>Licence de chimie</h4><p>Université de Bordeaux</p></li>
-        <li><span>2020 à 2021</span><h4>Première année d'études de santé (PASS)</h4><p>Université de Bordeaux</p></li>
-        <li><span>2020</span><h4>Baccalauréat scientifique</h4><p>Lycée Jeanne d'Arc Assomption, Pessac</p></li>
+      <div><h2>Formations</h2><ol>
+        <li class="actuel"><span>Depuis 2024</span><h3>Bachelor informatique</h3><p>EPSI Bordeaux. Administration des systèmes, des réseaux et des bases de données.</p></li>
+        <li><span>2021 à 2024</span><h3>Licence de chimie</h3><p>Université de Bordeaux</p></li>
+        <li><span>2020 à 2021</span><h3>Première année d'études de santé (PASS)</h3><p>Université de Bordeaux</p></li>
+        <li><span>2020</span><h3>Baccalauréat scientifique</h3><p>Lycée Jeanne d'Arc Assomption, Pessac</p></li>
       </ol></div>
     </div>
   </section>
 
-  <section class="appel">
+  <section id="competences" class="aplat vert bande competences">
     <div class="cadre">
-      <h2>Quelle tâche vous fait perdre du temps ?</h2>
-      <a class="bouton clair" href="contact.html">Me contacter</a>
+      <h2>Compétences</h2>
+      <dl>
+        <div><dt>Programmation</dt><dd>Python, PowerShell, Bash, SQL, JavaScript et TypeScript (React, Vue), C#</dd></div>
+        <div><dt>Systèmes</dt><dd>Linux (Ubuntu, Debian, Alpine), Windows Server, Active Directory, Docker, Ansible, Proxmox, VMware</dd></div>
+        <div><dt>Données et supervision</dt><dd>PostgreSQL, MySQL, MongoDB, Grafana, Prometheus, Loki, Zabbix</dd></div>
+        <div><dt>Réseau</dt><dd>pfSense, OPNsense, VLAN, VPN, routage, DNS, DHCP, Wireshark</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="appel aplat jaune">
+    <div class="cadre">
+      <h2>Quelle tâche vous fait perdre du temps ?</h2>
+      <a class="bouton" href="contact.html">Me contacter</a>
     </div>
   </section>
 </main>
 
-<footer class="pied">
+<footer class="pied aplat encre">
   <div class="cadre">
     <p class="liens"><a href="mailto:arthur.mages@gmail.com">arthur.mages@gmail.com</a><a href="https://github.com/ArthurMages">GitHub</a><a href="assets/Arthur-Mages-CV.pdf">CV (PDF)</a></p>
     <p>Site édité par Arthur Magès, hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Aucun cookie, aucune mesure d'audience.</p>

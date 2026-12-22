@@ -1,0 +1,23 @@
+# Arthur Magès
+
+> Développeur Python et administrateur systèmes à Bordeaux. Missions à distance, le soir et le week-end : automatisation, nettoyage de fichiers, logiciels Windows, supervision de serveurs et bases PostgreSQL.
+
+## Pages
+
+- [Accueil](https://arthurmages.github.io/): services, démonstration, parcours et compétences
+- [Projets](https://arthurmages.github.io/projets.html): dix projets détaillés, avec captures et liens vers le code public
+- [Contact](https://arthurmages.github.io/contact.html): formulaire, disponibilités et questions fréquentes
+- [CV](https://arthurmages.github.io/assets/Arthur-Mages-CV.pdf): CV d'une page en PDF
+
+## Projets
+
+- [PCMopping](https://arthurmages.github.io/projets.html#pcmopping): Python, CustomTkinter, PyInstaller, GitHub Actions
+- [Veille des marchés publics](https://arthurmages.github.io/projets.html#marches-publics): Python, FastAPI, DuckDB, SQLite, Docker
+- [Registres HACCP](https://arthurmages.github.io/projets.html#haccp): React Native, Expo, TypeScript, SQLite
+- [Aurdinater](https://arthurmages.github.io/projets.html#aurdinater): Python, HTML, CSS, GitHub Actions
+- [Asteria](https://arthurmages.github.io/projets.html#asteria): Ansible, OPNsense, Docker, PostgreSQL, Active Directory
+- [Supervision d'un parc](https://arthurmages.github.io/projets.html#supervision): Prometheus, Alertmanager, Grafana, Python, Bash
+- [Cabot](https://arthurmages.github.io/projets.html#cabot): Python, Django, Playwright, SonarQube, Semgrep
+- [Administration PostgreSQL](https://arthurmages.github.io/projets.html#postgresql): PostgreSQL, Docker, Bash, Prometheus, Grafana
+- [DreamGuide](https://arthurmages.github.io/projets.html#dreamguide): React Native, Expo, TypeScript
+- [Jeu de combat en ligne](https://arthurmages.github.io/projets.html#jeu): C#, ASP.NET Core, SignalR, PostgreSQL, Unity
