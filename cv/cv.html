@@ -9,7 +9,7 @@
 @font-face { font-family: "Instrument"; src: url("../assets/fonts/InstrumentSans-Bold.woff2"); font-weight: 700; }
 @page { size: A4; margin: 10mm 15mm; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font: 400 8.9pt/1.33 "Instrument", sans-serif; color: #152238; -webkit-print-color-adjust: exact; }
+body { font: 400 9.2pt/1.36 "Instrument", sans-serif; color: #152238; -webkit-print-color-adjust: exact; display: flex; flex-direction: column; justify-content: space-between; height: 276mm; }
 h1, h2, h3 { font-family: "Bricolage", sans-serif; line-height: 1.15; }
 h1 { font-size: 24pt; letter-spacing: -.02em; }
 .titre { font-size: 13pt; color: #1c4f9c; font-weight: 700; margin-top: 1mm; }
@@ -17,13 +17,14 @@ h1 { font-size: 24pt; letter-spacing: -.02em; }
 a { color: inherit; }
 .contact span { margin-right: 5mm; }
 .intro { margin-top: 3.5mm; }
-h2 { font-size: 13pt; color: #1c4f9c; margin: 2.8mm 0 1.3mm; padding-bottom: 1mm; border-bottom: .4mm solid #f6cb3c; break-after: avoid; }
+h2 { font-size: 13pt; color: #1c4f9c; margin: 0 0 1.5mm; padding-bottom: 1mm; border-bottom: .4mm solid #f6cb3c; break-after: avoid; }
 h3 { font-size: 10.8pt; }
 article { break-inside: avoid; margin-bottom: 1.4mm; }
 .ligne { display: flex; justify-content: space-between; gap: 6mm; align-items: baseline; }
 .quand { color: #4a5a73; white-space: nowrap; }
 ul { padding-left: 4.5mm; }
-.comp div { margin-bottom: .8mm; }
+.comp div + div { margin-top: .6mm; }
+section > article:last-child { margin-bottom: 0; }
 </style>
 </head>
 <body>
@@ -31,9 +32,10 @@ ul { padding-left: 4.5mm; }
   <h1>Arthur Magès</h1>
   <p class="titre">Développeur Python et automatisation</p>
   <p class="contact"><!--TEL--><span><a href="mailto:arthur.mages@gmail.com">arthur.mages@gmail.com</a></span><span><a href="https://arthurmages.github.io">arthurmages.github.io</a></span><span><a href="https://github.com/ArthurMages">github.com/ArthurMages</a></span><span>Bordeaux</span></p>
-  <p class="intro">J'écris des scripts et de petits logiciels qui remplacent des tâches manuelles. Mon métier d'administrateur systèmes et réseaux m'a appris à livrer des outils qui se surveillent, se restaurent et se dépannent. Disponible à distance, le soir et le week-end.</p>
+  <p class="intro">J'écris des scripts et de petits logiciels qui remplacent des tâches manuelles. Mon métier d'administrateur systèmes et réseaux m'a appris à livrer des outils qui se surveillent, se restaurent et se dépannent. Disponible soirs et week-ends.</p>
 </header>
 
+<section>
 <h2>Projets</h2>
 <article>
   <div class="ligne"><h3>PCMopping, logiciel de maintenance Windows</h3><span class="quand">github.com/ArthurMages/PCMopping</span></div>
@@ -76,7 +78,9 @@ ul { padding-left: 4.5mm; }
     <li>Jeu de combat en ligne, projet personnel à deux en cours (C#, ASP.NET Core, PostgreSQL, Unity).</li>
   </ul>
 </article>
+</section>
 
+<section>
 <h2>Expériences</h2>
 <article>
   <div class="ligne"><h3>Analyste SIEM, stage</h3><span class="quand">Avril à juin 2025</span></div>
@@ -99,13 +103,17 @@ ul { padding-left: 4.5mm; }
   <p>Groupe Mieux Vivre</p>
   <ul><li>Refonte des règles de pare-feu, stratégies de groupe (GPO), sécurisation des postes et des comptes.</li></ul>
 </article>
+</section>
 
+<section>
 <h2>Formations</h2>
-<div class="ligne"><p><strong>Baccalauréat scientifique</strong>, lycée Jeanne d'Arc Assomption, Pessac</p><span class="quand">2020</span></div>
-<div class="ligne"><p><strong>Première année d'études de santé (PASS)</strong>, Université de Bordeaux</p><span class="quand">2020 à 2021</span></div>
-<div class="ligne"><p><strong>Licence de chimie</strong>, Université de Bordeaux</p><span class="quand">2021 à 2024</span></div>
 <div class="ligne"><p><strong>Bachelor informatique</strong> (systèmes, réseaux et bases de données), EPSI Bordeaux</p><span class="quand">Depuis 2024</span></div>
+<div class="ligne"><p><strong>Licence de chimie</strong>, Université de Bordeaux</p><span class="quand">2021 à 2024</span></div>
+<div class="ligne"><p><strong>Première année d'études de santé (PASS)</strong>, Université de Bordeaux</p><span class="quand">2020 à 2021</span></div>
+<div class="ligne"><p><strong>Baccalauréat scientifique</strong>, lycée Jeanne d'Arc Assomption, Pessac</p><span class="quand">2020</span></div>
+</section>
 
+<section>
 <h2>Compétences</h2>
 <div class="comp">
   <div><strong>Programmation :</strong> Python, PowerShell, Bash, SQL, JavaScript et TypeScript (React, Vue), C#</div>
@@ -113,9 +121,8 @@ ul { padding-left: 4.5mm; }
   <div><strong>Données et supervision :</strong> PostgreSQL, MySQL, MongoDB, Grafana, Prometheus, Loki, Zabbix</div>
   <div><strong>Réseau :</strong> pfSense, OPNsense, VLAN, VPN, routage, DNS, DHCP, Wireshark</div>
   <div><strong>Langues :</strong> français (langue maternelle), anglais (courant), allemand et espagnol (scolaire)</div>
+  <div><strong>Distinction et intérêts :</strong> prix national au concours MyDIL (2025), comédie musicale depuis plus de quatorze ans</div>
 </div>
-
-<h2>Distinction et intérêts</h2>
-<p>Prix national au concours MyDIL (2025). Comédie musicale depuis plus de quatorze ans.</p>
+</section>
 </body>
 </html>
