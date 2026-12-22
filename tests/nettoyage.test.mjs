@@ -44,3 +44,11 @@ test("l'exemple de la page contient doublons et anomalies", () => {
   const r = nettoyer(html.match(/<textarea[^>]*>([\s\S]*?)<\/textarea>/)[1]);
   assert.deepEqual([r.lues, r.contacts.length, r.aVerifier], [9, 6, 1]);
 });
+
+test("remet le prénom devant un nom de famille en capitales", () => {
+  const nom = (t) => nettoyer(t).contacts[0].nom.valeur;
+  assert.equal(nom("DUPUY camille"), "Camille Dupuy");
+  assert.equal(nom("DE LA TOUR Jean-Marc"), "Jean-Marc De La Tour");
+  assert.equal(nom("TOM GARNIER"), "Tom Garnier");
+  assert.equal(nom("nadia benali"), "Nadia Benali");
+});

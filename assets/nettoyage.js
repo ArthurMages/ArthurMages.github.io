@@ -7,6 +7,9 @@ const COLONNES = ["nom", "email", "telephone", "date"];
 const sansAccents = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 function nettoyerNom(t) {
+  // « DUPUY camille » : un nom de famille en capitales placé devant passe après le prénom.
+  const nomDevant = t.match(/^((?:\p{Lu}[\p{Lu}'’-]+ )+)(\p{L}.*\p{Ll}.*)$/u);
+  if (nomDevant) t = `${nomDevant[2]} ${nomDevant[1].trim()}`;
   return t.toLocaleLowerCase("fr").replace(/(^|[\s'’-])(\p{L})/gu, (_, avant, l) => avant + l.toLocaleUpperCase("fr"));
 }
 
