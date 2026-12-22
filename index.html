@@ -4,43 +4,123 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthur Magès, développeur Python et automatisation à Bordeaux</title>
-<meta name="description" content="Scripts Python, petits logiciels Windows, nettoyage de fichiers et supervision de serveurs. Missions freelance courtes, à distance, soirs et week-ends.">
+<meta name="description" content="Développeur Python et administrateur systèmes à Bordeaux : automatisation, logiciels Windows, bases de données et supervision. Projets, parcours et contact.">
 <link rel="canonical" href="https://arthurmages.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://arthurmages.github.io/">
-<meta property="og:title" content="Arthur Magès, développeur Python et automatisation">
-<meta property="og:description" content="Je programme les tâches que vous refaites à la main.">
-<meta name="theme-color" content="#f6cb3c">
+<meta property="og:title" content="Arthur Magès, développeur Python et automatisation à Bordeaux">
+<meta property="og:description" content="Développeur Python et administrateur systèmes à Bordeaux : automatisation, logiciels Windows, bases de données et supervision. Projets, parcours et contact.">
+<meta property="og:image" content="https://arthurmages.github.io/assets/img/partage.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/slider.js"></script>
 <script type="module" src="assets/app.js"></script>
 </head>
 <body>
 <a class="evitement" href="#contenu">Aller au contenu</a>
-
-<header class="entete cadre">
-  <a class="nom" href="#contenu">Arthur Magès</a>
-  <nav aria-label="Navigation principale">
-    <a href="#services">Services</a>
-    <a href="#projets">Projets</a>
-    <a href="#parcours">Parcours</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="entete">
+  <div class="cadre">
+    <a class="nom" href="index.html">Arthur Magès</a>
+    <nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="projets.html">Projets</a><a href="index.html#a-propos">À propos</a><a href="contact.html">Contact</a></nav>
+  </div>
 </header>
 
 <main id="contenu">
   <section class="accueil cadre">
     <h1>Je programme les tâches que vous refaites à la main.</h1>
-    <p class="chapeau">Je suis développeur Python et administrateur systèmes à Bordeaux. Je prends des missions courtes, à distance, le soir et le week-end.</p>
+    <div class="intro">
+      <p>Je suis Arthur Magès, développeur Python et administrateur systèmes à Bordeaux. Je prends des missions à distance, le soir et le week-end.</p>
+      <p class="actions"><a class="bouton" href="contact.html">Me contacter</a><a class="bouton clair" href="projets.html">Voir mes projets</a></p>
+    </div>
+  </section>
+
+  <section class="projets-accueil" aria-labelledby="titre-projets">
+    <div class="cadre titre-ligne">
+      <h2 id="titre-projets">Projets</h2>
+      <a href="projets.html">Tous les projets en détail</a>
+    </div>
+    <div class="slider grand" role="region" aria-roledescription="carrousel" aria-label="Projets">
+      <ul class="piste" tabindex="0">
+        <li class="vue" data-titre="PCMopping">
+          <a class="visuel" href="projets.html#pcmopping" tabindex="-1" aria-hidden="true"><img src="assets/img/pcmopping-1.webp" width="1440" height="900" alt=""></a>
+          <div class="texte">
+            <h3>PCMopping</h3>
+            <p>Un logiciel Windows qui repère les fichiers inutiles et les doublons, puis explique pourquoi il les propose.</p>
+            <p class="technique">Python, CustomTkinter, PyInstaller, GitHub Actions</p>
+            <p class="liens"><a href="projets.html#pcmopping">Découvrir le projet<span class="lecteur"> PCMopping</span></a><a href="https://github.com/ArthurMages/PCMopping">Voir le code<span class="lecteur"> de PCMopping</span> sur GitHub</a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="Aurdinater">
+          <a class="visuel" href="projets.html#aurdinater" tabindex="-1" aria-hidden="true"><img src="assets/img/aurdinater-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Aurdinater</h3>
+            <p>Un musée des pannes informatiques, généré en Python et publié automatiquement à chaque contribution.</p>
+            <p class="technique">Python, HTML, CSS, GitHub Actions</p>
+            <p class="liens"><a href="projets.html#aurdinater">Découvrir le projet<span class="lecteur"> Aurdinater</span></a><a href="https://github.com/ArthurMages/Aurdinater">Voir le code<span class="lecteur"> de Aurdinater</span> sur GitHub</a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="Asteria">
+          <a class="visuel" href="projets.html#asteria" tabindex="-1" aria-hidden="true"><img src="assets/img/asteria-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Asteria</h3>
+            <p>La reprise en main du système d'information d'une entreprise fictive : treize machines sur deux sites.</p>
+            <p class="technique">Ansible, OPNsense, Docker, PostgreSQL, Active Directory</p>
+            <p class="liens"><a href="projets.html#asteria">Découvrir le projet<span class="lecteur"> Asteria</span></a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="Supervision d'un parc">
+          <a class="visuel" href="projets.html#supervision" tabindex="-1" aria-hidden="true"><img src="assets/img/supervision-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Supervision d'un parc</h3>
+            <p>Quatre serveurs surveillés en continu, avec un tableau de bord et des alertes testées par de fausses pannes.</p>
+            <p class="technique">Prometheus, Alertmanager, Grafana, Python, Bash</p>
+            <p class="liens"><a href="projets.html#supervision">Découvrir le projet<span class="lecteur"> Supervision d'un parc</span></a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="Cabot">
+          <a class="visuel" href="projets.html#cabot" tabindex="-1" aria-hidden="true"><img src="assets/img/cabot-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Cabot</h3>
+            <p>La maintenance d'un outil de surveillance open source en Python : corrections, sécurité et tests.</p>
+            <p class="technique">Python, Django, Playwright, SonarQube, Semgrep</p>
+            <p class="liens"><a href="projets.html#cabot">Découvrir le projet<span class="lecteur"> Cabot</span></a><a href="https://github.com/ArthurMages/cabot-Cours-TMA">Voir le code<span class="lecteur"> de Cabot</span> sur GitHub</a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="Administration PostgreSQL">
+          <a class="visuel" href="projets.html#postgresql" tabindex="-1" aria-hidden="true"><img src="assets/img/postgresql-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>Administration PostgreSQL</h3>
+            <p>Une base de données sécurisée, sauvegardée, optimisée et surveillée, documentée pas à pas.</p>
+            <p class="technique">PostgreSQL, Docker, Bash, Prometheus, Grafana</p>
+            <p class="liens"><a href="projets.html#postgresql">Découvrir le projet<span class="lecteur"> Administration PostgreSQL</span></a><a href="https://github.com/ArthurMages/TP-SGBD">Voir le code<span class="lecteur"> de Administration PostgreSQL</span> sur GitHub</a></p>
+          </div>
+        </li>
+        <li class="vue" data-titre="DreamGuide">
+          <a class="visuel" href="projets.html#dreamguide" tabindex="-1" aria-hidden="true"><img src="assets/img/dreamguide-1.webp" width="1440" height="900" alt="" loading="lazy"></a>
+          <div class="texte">
+            <h3>DreamGuide</h3>
+            <p>Une application mobile pour noter ses rêves, les retrouver et observer leurs tendances.</p>
+            <p class="technique">React Native, Expo, TypeScript</p>
+            <p class="liens"><a href="projets.html#dreamguide">Découvrir le projet<span class="lecteur"> DreamGuide</span></a><a href="https://github.com/ArthurMages/DreamGuide">Voir le code<span class="lecteur"> de DreamGuide</span> sur GitHub</a></p>
+          </div>
+        </li>
+      </ul>
+      <div class="commandes" hidden>
+        <button type="button" class="fleche" data-pas="-1" aria-label="Précédent"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="reperes"></div>
+        <button type="button" class="fleche" data-pas="1" aria-label="Suivant"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
   </section>
 
   <section id="demo" class="demo" aria-labelledby="demo-titre">
     <div class="cadre">
       <div class="demo-tete">
         <div>
-          <h2 id="demo-titre">Un exemple : cette liste de clients</h2>
+          <h2 id="demo-titre">Un exemple à essayer : cette liste de clients</h2>
           <p>Modifiez-la ou collez la vôtre. Tout est calculé dans votre navigateur, rien n'est envoyé.</p>
         </div>
         <div class="demo-actions">
@@ -95,103 +175,44 @@ TOM GARNIER;tom.garnier@example.fr;06-39-98-02-68;1er avril 2026</textarea>
     </dl>
   </section>
 
-  <section id="projets" class="cadre bloc">
-    <h2>Projets</h2>
-
-    <article class="projet vedette">
-      <a class="visuel" href="https://github.com/ArthurMages/PCMopping"><img src="assets/img/pcmopping.webp" width="1475" height="800" alt="PCMopping : liste de fichiers détectés, avec leur taille, leur niveau de risque et un conseil"></a>
+  <section id="a-propos" class="cadre bloc">
+    <div class="apropos">
+      <h2>À propos</h2>
       <div>
-        <h3>PCMopping</h3>
-        <p>Un logiciel Windows de nettoyage que je développe seul, en Python. Il repère les fichiers inutiles et les doublons exacts, explique pourquoi il les propose, et peut les mettre en quarantaine pour revenir en arrière.</p>
-        <p>Le plus difficile était de ne rien supprimer à tort : clés, projets en cours, sauvegardes de jeux et dernière copie d'un doublon sont protégés.</p>
-        <p class="technique">Python, CustomTkinter, PyInstaller, GitHub Actions</p>
-        <p class="liens"><a href="https://github.com/ArthurMages/PCMopping">Voir le code</a><a href="https://github.com/ArthurMages/PCMopping/releases/latest">Télécharger la dernière version</a></p>
+        <p>J'ai commencé par la chimie. J'y ai pris l'habitude de tester une hypothèse avant de conclure, et c'est aussi ma façon de programmer.</p>
+        <p>Aujourd'hui, je suis administrateur systèmes et réseaux en alternance et je termine mon bachelor informatique. Je connais donc les deux côtés d'un outil : l'écrire, puis le faire fonctionner tous les jours. En 2025, j'ai aussi remporté un prix national au concours MyDIL.</p>
+        <p>En dehors de l'informatique, je pratique la comédie musicale depuis plus de quatorze ans.</p>
+        <p class="liens"><a href="assets/Arthur-Mages-CV.pdf">Lire mon CV (PDF)</a></p>
       </div>
-    </article>
-
-    <div class="duo">
-      <article class="projet">
-        <a class="visuel" href="https://arthurmages.github.io/Aurdinater/"><img src="assets/img/aurdinater.webp" width="1280" height="800" loading="lazy" alt="Page d'accueil du site Aurdinater"></a>
-        <h3>Aurdinater</h3>
-        <p>Un musée des pannes informatiques, réalisé à deux. Un générateur en Python transforme des fichiers Markdown en site, et chaque contribution est vérifiée puis publiée automatiquement.</p>
-        <p class="technique">Python, HTML, CSS, GitHub Actions</p>
-        <p class="liens"><a href="https://arthurmages.github.io/Aurdinater/">Visiter le site</a><a href="https://github.com/ArthurMages/Aurdinater">Voir le code</a></p>
-      </article>
-
-      <article class="projet">
-        <div class="visuel"><img src="assets/img/supervision.webp" width="1280" height="800" loading="lazy" alt="Tableau de bord Grafana : état des services, temps de réponse, processeur, mémoire et disque"></div>
-        <h3>Supervision d'un parc de serveurs</h3>
-        <p>Quatre machines virtuelles surveillées de bout en bout, avec un tableau de bord et des alertes. J'ai provoqué des pannes pour vérifier que chacune était détectée. Travail individuel sur une entreprise fictive.</p>
-        <p class="technique">Prometheus, Alertmanager, Grafana, Python, Bash</p>
-      </article>
-
-      <article class="projet">
-        <h3>Asteria, reprise en main d'un système d'information</h3>
-        <p>À cinq, nous avons reconstruit sur maquette le réseau d'une entreprise fictive : treize machines, deux pare-feu, une application en conteneurs et une base PostgreSQL répliquée. Les configurations des pare-feu sont sauvegardées chaque nuit.</p>
-        <p class="technique">Ansible, OPNsense, Docker, PostgreSQL, Active Directory</p>
-      </article>
-
-      <article class="projet">
-        <h3>Cabot, maintenance d'un logiciel existant</h3>
-        <p>À trois, nous avons repris un outil de surveillance open source écrit en Python. J'ai corrigé des bugs et des failles, mis en place des tests automatisés dans un navigateur et documenté le plan de test.</p>
-        <p class="technique">Python, Django, Playwright, SonarQube, Semgrep</p>
-        <p class="liens"><a href="https://github.com/ArthurMages/cabot-Cours-TMA">Voir le code</a></p>
-      </article>
     </div>
-
-    <h3 class="liste-titre">Tous les autres projets</h3>
-    <ul class="liste">
-      <li><h4>Jeu de combat en ligne</h4><p>Projet personnel à deux, en cours : moteur de combat, serveur avec comptes et parties en temps réel, client 3D. Dépôt privé.</p><p class="technique">C#, ASP.NET Core, PostgreSQL, Unity</p><span class="annee">2026</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/TP-SGBD">Administration PostgreSQL</a></h4><p>Huit travaux documentés : droits d'accès, sauvegarde et restauration, optimisation de requêtes, supervision.</p><p class="technique">PostgreSQL, Docker, Grafana</p><span class="annee">2026</span></li>
-      <li><h4>Haute disponibilité</h4><p>Travaux pratiques sur des services qui continuent de répondre quand une machine tombe.</p><p class="technique">Pacemaker, HAProxy, Ceph, MySQL</p><span class="annee">2026</span></li>
-      <li><h4>Requêtes et index MongoDB</h4><p>Exercices de modélisation, d'agrégation et d'indexation.</p><p class="technique">MongoDB, JavaScript</p><span class="annee">2026</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/CoursTestUnitCsharp">Tests unitaires en C#</a></h4><p>Stock, panier et heure en toutes lettres, écrits avec leurs tests. À deux.</p><p class="technique">C#, .NET</p><span class="annee">2026</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/mazecs-final-amages-sgodard">Labyrinthe</a></h4><p>Jeu jouable dans un terminal puis dans un navigateur, développé à deux à partir d'une base fournie en cours.</p><p class="technique">C#, Blazor</p><span class="annee">2026</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/PizzaMansiet">PizzaMansiet</a></h4><p>Site de commande de pizzas, projet de cours.</p><p class="technique">Vue 3, TypeScript, Playwright</p><span class="annee">2025</span></li>
-      <li><h4>Observatoire des Vertes Vallées</h4><p>Réseau d'un établissement public fictif, à trois : pare-feu, domaine Windows, cloud privé.</p><p class="technique">pfSense, Windows Server, Nextcloud</p><span class="annee">2025</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/DreamGuide">DreamGuide</a></h4><p>Application mobile de journal de rêves avec recherche, statistiques et export, à deux.</p><p class="technique">React Native, TypeScript</p><span class="annee">2025</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/ERStats">ER Stats</a></h4><p>Profils, historiques et classements des joueurs d'un jeu en ligne, à partir de son API.</p><p class="technique">React, API REST</p><span class="annee">2025</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/ProjetCybersecuriteSN1">Démonstration de faille XSS</a></h4><p>Une application volontairement vulnérable, et sa version corrigée.</p><p class="technique">PHP, Python</p><span class="annee">2025</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/InnovaMemberTest">Mini-jeux de hasard</a></h4><p>Machine à sous, boîte mystère et roulette, sans bibliothèque.</p><p class="technique">JavaScript</p><span class="annee">2025</span></li>
-      <li><h4>EPSI Cards</h4><p>Jeu de cartes dans le terminal contre l'ordinateur, à deux. Dépôt privé.</p><p class="technique">Python</p><span class="annee">2025</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/MuseumEffectEPSI">Museum Effect</a></h4><p>Site de présentation de musées avec formulaire de contact, en équipe.</p><p class="technique">PHP, SQL, CSS</p><span class="annee">2024</span></li>
-      <li><h4><a href="https://github.com/ArthurMages/Exo-GIT-SN1">Premiers pas avec Git</a></h4><p>Petites pages écrites à deux pour apprendre à collaborer.</p><p class="technique">HTML, CSS, Git</p><span class="annee">2024</span></li>
-    </ul>
+    <div class="parcours">
+      <div><h3>Expériences</h3><ol>
+        <li><span>Avril à juin 2025</span><h4>Analyste SIEM, stage</h4><p>Laboratoire CELIA, CNRS. Comparaison de solutions de collecte de journaux, puis documentation complète de la solution Loki, Prometheus et Grafana.</p></li>
+        <li><span>Janvier à février 2026</span><h4>Support technique de niveau 2, stage</h4><p>Bouygues Telecom Entreprises. Diagnostic d'incidents réseau en binôme, pour des clients professionnels.</p></li>
+        <li><span>Depuis 2026</span><h4>Administrateur systèmes et réseaux, alternance</h4><p>Groupe Mieux Vivre. Refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes.</p></li>
+      </ol></div>
+      <div><h3>Formations</h3><ol>
+        <li><span>2020</span><h4>Baccalauréat scientifique</h4><p>Lycée Jeanne d'Arc Assomption, Pessac</p></li>
+        <li><span>2020 à 2021</span><h4>Première année d'études de santé (PASS)</h4><p>Université de Bordeaux</p></li>
+        <li><span>2021 à 2024</span><h4>Licence de chimie</h4><p>Université de Bordeaux</p></li>
+        <li><span>Depuis 2024</span><h4>Bachelor informatique</h4><p>EPSI Bordeaux. Administration des systèmes, des réseaux et des bases de données.</p></li>
+      </ol></div>
+    </div>
   </section>
 
-  <section class="cadre bloc">
-    <h2>Comment se passe une mission</h2>
-    <ol class="etapes">
-      <li><h3>Vous m'expliquez la tâche</h3><p>Un email suffit, avec si possible un fichier d'exemple sans données sensibles.</p></li>
-      <li><h3>Je vous envoie un devis</h3><p>Il décrit ce qui sera livré, le prix et le délai. Si je ne suis pas la bonne personne, je vous le dis.</p></li>
-      <li><h3>Vous testez sur vos cas réels</h3><p>Je corrige, puis je livre le code source et un mode d'emploi.</p></li>
-    </ol>
-  </section>
-
-  <section id="parcours" class="cadre bloc">
-    <h2>Parcours</h2>
-    <ul class="parcours">
-      <li><span>En cours</span><div><h3>Administrateur systèmes et réseaux, en alternance</h3><p>Groupe Mieux Vivre : refonte des règles de pare-feu, stratégies de sécurité des postes et des comptes</p></div></li>
-      <li><span>Depuis 2024</span><div><h3>Bachelor informatique</h3><p>EPSI Bordeaux, administration systèmes, réseaux et bases de données</p></div></li>
-      <li><span>Janvier à février 2026</span><div><h3>Support technique de niveau 2, stage</h3><p>Bouygues Telecom Entreprises : diagnostic d'incidents réseau en binôme, pour des clients professionnels</p></div></li>
-      <li><span>Avril à juin 2025</span><div><h3>Analyste SIEM, stage</h3><p>Laboratoire CELIA du CNRS : comparaison de solutions de collecte de journaux, documentation complète de la solution retenue</p></div></li>
-      <li><span>2021 à 2024</span><div><h3>Licence de chimie</h3><p>Université de Bordeaux</p></div></li>
-    </ul>
-    <p class="liens"><a href="assets/Arthur-Mages-CV.pdf">Lire mon CV (PDF)</a></p>
-  </section>
-
-  <section id="contact" class="contact">
+  <section class="appel">
     <div class="cadre">
       <h2>Quelle tâche vous fait perdre du temps ?</h2>
-      <p>Décrivez-la en quelques lignes. J'ai un poste en journée, je réponds donc le soir.</p>
-      <p class="adresse"><a href="mailto:arthur.mages@gmail.com?subject=Une%20t%C3%A2che%20%C3%A0%20automatiser">arthur.mages@gmail.com</a></p>
-      <p class="liens"><a href="https://github.com/ArthurMages">Mon profil GitHub</a></p>
+      <a class="bouton clair" href="contact.html">Me contacter</a>
     </div>
   </section>
 </main>
 
-<footer class="cadre pied">
-  <p>Site édité par Arthur Magès et hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Aucun cookie, aucune mesure d'audience.</p>
+<footer class="pied">
+  <div class="cadre">
+    <p class="liens"><a href="mailto:arthur.mages@gmail.com">arthur.mages@gmail.com</a><a href="https://github.com/ArthurMages">GitHub</a><a href="assets/Arthur-Mages-CV.pdf">CV (PDF)</a></p>
+    <p>Site édité par Arthur Magès, hébergé par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Aucun cookie, aucune mesure d'audience.</p>
+  </div>
 </footer>
 </body>
 </html>

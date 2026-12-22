@@ -2,7 +2,8 @@
 
 Site statique publié sur <https://arthurmages.github.io>, sans dépendance ni étape de compilation.
 
-- `index.html`, `assets/` : le site et la démonstration de nettoyage de liste
+- `index.html`, `projets.html`, `contact.html` : les trois pages
+- `assets/` : styles, slider, démonstration de nettoyage, images
 - `cv/` : le CV en HTML et le script qui en fait un PDF
 
 ```bash
